@@ -30,7 +30,7 @@ Résume ta lecture à l'utilisateur puis identifie le cas :
 
 ### 3. Rédaction du `CLAUDE.md`
 
-Le fichier doit tenir sur un écran (au-delà = ignoré par le LLM). Ton impératif, non-négociable. Adapter les termes à la stack (ex. "modules" en Python, "packages" en Go).
+Le fichier reste court : chaque règle dite une fois, à l'impératif, avec sa raison quand elle n'est pas évidente. Adapter les termes à la stack (ex. "modules" en Python, "packages" en Go).
 
 Template à adapter :
 
