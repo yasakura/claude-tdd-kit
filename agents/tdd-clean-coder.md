@@ -86,9 +86,7 @@ Ce qu'aucun test ne demande est du code mort en puissance, et le mutation testin
 ### 6. Frontières (couche 1, ceinture + bretelles)
 
 - Avant de fermer le cycle, `grep` les imports du fichier que tu viens de créer/modifier.
-- Si le fichier est sous `domain/` : aucun import de React, Redux, Firebase, styled-components, ou toute lib UI/infra. Sinon → alerte utilisateur, tu n'as pas le droit de commit.
-- Si le fichier est sous `data/` : aucun import de React / Redux / styled-components. Import de Firebase et domain OK.
-- Adapte ces règles selon ce que le `CLAUDE.md` déclare pour ce projet.
+- Compare-les aux interdits que le `CLAUDE.md` du projet déclare pour la couche de ce fichier (typiquement : rien d'UI ni d'infra dans la couche métier pure). Une violation → alerte l'utilisateur, et pas de commit.
 
 ## Protocole anti test-tampering (règle absolue)
 
